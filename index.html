@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Vinimaya Group - 3D Visualization, Animation & Video Editing Studio in Surat, Gujarat">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Vinimaya Group">
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- Responsive & Browser Support -->
+    <title>Vinimaya Group — 3D & Motion Studio</title>
+    <link rel="icon" type="png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    
+    <!-- Google Fonts (with fallback) -->
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ═══ AI CHAT BOT ═══ -->
+    <div class="ai-chat-widget" id="aiChatWidget">
+        <div class="chat-header">
+            <div class="chat-title">
+                <span class="chat-icon">💬</span>
+                Vinimaya AI
+            </div>
+            <button class="chat-close" id="chatClose">✕</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="chat-message bot-message">
+                <div class="message-content">
+                    Hello! 👋 I'm Vinimaya's AI Assistant. Ask me about our services, pricing, project timelines, or anything related to 3D visualization and motion graphics. How can I help?
+                </div>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" class="chat-input" id="chatInput" placeholder="Ask me anything..." />
+            <button class="chat-send" id="chatSend">Send</button>
+        </div>
+    </div>
+
+    <button class="ai-chat-toggle" id="aiChatToggle">
+        <span class="chat-toggle-icon">💬</span>
+        <span class="chat-toggle-text">Chat</span>
+    </button>
+
+    <!-- ═══ NAV ═══ -->
+    <nav>
+        <a href="#" class="logo">
+            <img src="logo.png" alt="Vinimaya Group Logo">
+            Vinimaya Group
+        </a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Clients</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-btn">Start a Project</a>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-diag"></div>
+        <div class="hero-diag2"></div>
+        <div class="hero-bg-text">3D</div>
+        <div class="hero-shape"></div>
+
+        <div class="cube-wrap">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+            <div class="cube-scene">
+                <div class="cube">
+                    <div class="cube-face front"><img src="logo.png" alt=""></div>
+                    <div class="cube-face back"><img src="logo.png" alt=""></div>
+                    <div class="cube-face left"><img src="logo.png" alt=""></div>
+                    <div class="cube-face right"><img src="logo.png" alt=""></div>
+                    <div class="cube-face top"><img src="logo.png" alt=""></div>
+                    <div class="cube-face bottom"><img src="logo.png" alt=""></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-logo-mark">
+                <img src="logo.png" alt="Vinimaya Group">
+            </div>
+            <div class="hero-eyebrow">
+                <div class="eyebrow-line"></div>
+                3D Studio &nbsp;·&nbsp; Surat, Gujarat, India
+            </div>
+            <h1 class="hero-title">
+                We Make<br>
+                Products<br>
+                <span class="outline">Unforgettable</span>
+            </h1>
+            <p class="hero-sub">
+                Vinimaya Group creates photorealistic 3D product visuals, cinematic animations, and polished video edits
+                — for brands that refuse to blend in.<br>
+                <h3>
+                    "Perfection is our Satisfaction"
+                </h3>
+            </p>
+           <br>
+            <div class="hero-ctas">
+                <a href="#work" class="btn-primary">View Our Work</a>
+                <a href="#contact" class="btn-secondary">Start a Project <span class="arr">→</span></a>
+            </div>
+        </div>
+
+        <div class="scroll-hint">
+            <div class="scroll-line"></div>
+            Scroll to explore
+        </div>
+    </section>
+
+    <!-- ═══ TICKER ═══ -->
+    <div class="ticker">
+        <div class="ticker-track">
+            <span class="ticker-item">3D Product Visualization <span class="tsep">◆</span></span>
+            <span class="ticker-item">Architectural Animation <span class="tsep">◆</span></span>
+            <span class="ticker-item">Motion Graphics <span class="tsep">◆</span></span>
+            <span class="ticker-item">Video Editing <span class="tsep">◆</span></span>
+            <span class="ticker-item">Brand Films <span class="tsep">◆</span></span>
+            <span class="ticker-item">CGI &amp; VFX <span class="tsep">◆</span></span>
+            <span class="ticker-item">Product Renders <span class="tsep">◆</span></span>
+            <span class="ticker-item">Explainer Videos <span class="tsep">◆</span></span>
+            <span class="ticker-item">3D Product Visualization <span class="tsep">◆</span></span>
+            <span class="ticker-item">Architectural Animation <span class="tsep">◆</span></span>
+            <span class="ticker-item">Motion Graphics <span class="tsep">◆</span></span>
+            <span class="ticker-item">Video Editing <span class="tsep">◆</span></span>
+            <span class="ticker-item">Brand Films <span class="tsep">◆</span></span>
+            <span class="ticker-item">CGI &amp; VFX <span class="tsep">◆</span></span>
+            <span class="ticker-item">Product Renders <span class="tsep">◆</span></span>
+            <span class="ticker-item">Explainer Videos <span class="tsep">◆</span></span>
+        </div>
+    </div>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section class="services" id="services">
+        <div class="section-header reveal">
+            <div>
+                <div class="section-label">What We Do</div>
+                <h2 class="section-title">Our Core <span class="outline">Services</span></h2>
+            </div>
+            <p class="section-desc">From initial concept to final delivery, we produce visuals that stop the scroll,
+                build brand trust, and make your products sell themselves.</p>
+        </div>
+        <div class="services-grid reveal">
+            <div class="service-card">
+                <div class="service-num">01 / Service</div>
+                <span class="service-icon">🎯</span>
+                <div class="service-name">3D Product Visualization</div>
+                <div class="service-desc">Photorealistic renders of your products from every angle — ideal for
+                    e-commerce, catalogues, marketing campaigns, and product launches even before manufacturing is
+                    complete.</div>
+                <div class="service-tags">
+                    <span class="tag">Blender</span><span class="tag">Cinema 4D</span><span
+                        class="tag">KeyShot</span><span class="tag">4K Output</span><span class="tag">360° Views</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-num">02 / Service</div>
+                <span class="service-icon">🎬</span>
+                <div class="service-name">3D Animation</div>
+                <div class="service-desc">Captivating animated sequences that demonstrate product features, narrate your
+                    brand story, and create lasting impressions — from product explainers to architectural walkthroughs.
+                </div>
+                <div class="service-tags">
+                    <span class="tag">Motion Design</span><span class="tag">Product Demos</span><span
+                        class="tag">CGI</span><span class="tag">Explainer</span><span class="tag">Walkthroughs</span>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-num">03 / Service</div>
+                <span class="service-icon">✂️</span>
+                <div class="service-name">Video Editing</div>
+                <div class="service-desc">Professional post-production from corporate films to social reels. Color
+                    grading, sound design, VFX integration, and seamless storytelling that converts viewers into
+                    customers.</div>
+                <div class="service-tags">
+                    <span class="tag">Color Grade</span><span class="tag">Sound Design</span><span
+                        class="tag">VFX</span><span class="tag">Reels</span><span class="tag">Corporate Films</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PROCESS ═══ -->
+    <section class="process" id="process">
+        <div class="section-header reveal" style="grid-template-columns:1fr;">
+            <div>
+                <div class="section-label">How We Work</div>
+                <h2 class="section-title">Our 6-Step <span class="outline">Process</span></h2>
+            </div>
+        </div>
+        <div class="process-grid reveal">
+            <div class="process-step">
+                <div class="p-num">01</div>
+                <div class="p-title">Brief &amp; Discovery</div>
+                <div class="p-desc">We start by deeply understanding your goals, target audience, brand identity,
+                    product specifications, and project timeline.</div>
+            </div>
+            <div class="process-step">
+                <div class="p-num">02</div>
+                <div class="p-title">Concept &amp; Storyboard</div>
+                <div class="p-desc">Mood boards, visual concepts, and detailed storyboards are crafted and presented for
+                    your approval before any production begins.</div>
+            </div>
+            <div class="process-step">
+                <div class="p-num">03</div>
+                <div class="p-title">3D Build &amp; Model</div>
+                <div class="p-desc">Our artists build detailed 3D assets from scratch — precise geometry, realistic
+                    textures, materials, and cinematic lighting.</div>
+            </div>
+            <div class="process-step">
+                <div class="p-num">04</div>
+                <div class="p-title">Render &amp; Animate</div>
+                <div class="p-desc">High-fidelity renders and smooth animation sequences are produced and optimized for
+                    your target format and platform.</div>
+            </div>
+            <div class="process-step">
+                <div class="p-num">05</div>
+                <div class="p-title">Video Editing</div>
+                <div class="p-desc">Professional video editing refines raw footage with smooth cuts, color grading, 
+                    and sound design to create a polished and engaging final output.</div>
+            </div>
+            <div class="process-step">
+                <div class="p-num">06</div>
+                <div class="p-title">Review &amp; Deliver</div>
+                <div class="p-desc">We go through revision rounds together, make final refinements, and deliver all
+                    assets in every required format and resolution.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ STATS ═══ -->
+    <div class="stats-bar reveal">
+        <div class="stat-cell">
+            <div class="stat-val">10+</div>
+            <div class="stat-lbl">Projects Delivered</div>
+        </div>
+        <div class="stat-cell">
+            <div class="stat-val">9+</div>
+            <div class="stat-lbl">Happy Clients</div>
+        </div>
+        <div class="stat-cell">
+            <div class="stat-val">1+</div>
+            <div class="stat-lbl">Years Experience</div>
+        </div>
+        <div class="stat-cell">
+            <div class="stat-val">3+</div>
+            <div class="stat-lbl">Industries Served</div>
+        </div>
+    </div>
+
+    <!-- ═══ PORTFOLIO ═══ -->
+    <section class="work" id="work">
+        <div class="section-header reveal">
+            <div>
+                <div class="section-label">Portfolio</div>
+                <h2 class="section-title">Featured <span class="outline">Work</span></h2>
+            </div>
+            <p class="section-desc">A selection of our recent 3D visualization, animation, and video editing projects
+                across diverse industries.</p>
+        </div>
+        <!-- VIDEO 1 -->
+        <div class="work-card reveal">
+            <div class="work-thumb">
+                <video controls>
+                    <source src="video1.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="work-info">
+                <div>
+                    <div class="work-title">Luxury Product Animation</div>
+                    <div class="work-type">3D Visualization</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VIDEO 2 -->
+        <div class="work-card reveal">
+            <div class="work-thumb">
+                <video controls>
+                    <source src="video2.mp4" type="video/mp4">
+                    <div class="play-btn">▶</div>
+                </video>
+            </div>
+            <div class="work-info">
+                <div>
+                    <div class="work-title">Real Estate Walkthrough</div>
+                    <div class="work-type">Architectural Animation</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VIDEO 3 -->
+        <div class="work-card reveal">
+            <div class="work-thumb">
+                <video controls>
+                    <source src="video3.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="work-info">
+                <div>
+                    <div class="work-title">Brand Promo Video</div>
+                    <div class="work-type">Video Editing</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VIDEO 4 -->
+        <div class="work-card reveal">
+            <div class="work-thumb">
+                <video controls>
+                    <source src="video4.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="work-info">
+                <div>
+                    <div class="work-title">Luxury Product Animation</div>
+                    <div class="work-type">3D Visualization</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ INDUSTRIES ═══ -->
+    <section class="industries">
+        <div class="section-header reveal" style="grid-template-columns:1fr;margin-bottom:0;">
+            <div>
+                <div class="section-label">Industries</div>
+                <h2 class="section-title">Who We <span class="outline">Serve</span></h2>
+            </div>
+        </div>
+        <div class="industries-grid reveal">
+            <div class="industry-cell"><span class="ind-icon">🧴</span>
+                <div class="ind-name">Beauty &amp; Cosmetics</div>
+            </div>
+            <div class="industry-cell"><span class="ind-icon">🏗️</span>
+                <div class="ind-name">Real Estate &amp; Architecture</div>
+            </div>
+            <div class="industry-cell"><span class="ind-icon">⚙️</span>
+                <div class="ind-name">Manufacturing &amp; Industrial</div>
+            </div>
+            <div class="industry-cell"><span class="ind-icon">📱</span>
+                <div class="ind-name">Technology &amp; Electronics</div>
+            </div>
+            <div class="industry-cell"><span class="ind-icon">👗</span>
+                <div class="ind-name">Fashion &amp; Lifestyle</div>
+            </div>
+            <div class="industry-cell"><span class="ind-icon">🍽️</span>
+                <div class="ind-name">Food &amp; Beverage</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header reveal">
+            <div>
+                <div class="section-label">Client Words</div>
+                <h2 class="section-title">What They <span class="outline">Say</span></h2>
+            </div>
+            <p class="section-desc">We let our work and our clients speak for themselves. Here's what brands say after
+                working with Vinimaya Group.</p>
+        </div>
+        <div class="testi-grid">
+            <div class="testi-card reveal">
+                <div class="testi-stars">★★★★★</div>
+                <p class="testi-text">Vinimaya Group transformed our product catalogue completely. The 3D renders they
+                    delivered looked more real than actual photographs. Our online sales increased significantly after
+                    the new visuals went live.</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">RK</div>
+                    <div>
+                        <div class="testi-name">Rahul Kapoor</div>
+                        <div class="testi-role">Founder, Skinova Cosmetics</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card reveal">
+                <div class="testi-stars">★★★★★</div>
+                <p class="testi-text">The architectural walkthrough animation they created for our residential project
+                    was breathtaking. Clients could virtually walk through the property before it was even built.
+                    Bookings went through the roof.</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">PM</div>
+                    <div>
+                        <div class="testi-name">Priya Mehta</div>
+                        <div class="testi-role">Director, Skyline Realty</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card reveal">
+                <div class="testi-stars">★★★★★</div>
+                <p class="testi-text">We needed a product launch video with tight deadlines and high stakes. Vinimaya
+                    delivered outstanding quality ahead of schedule. The motion graphics and editing were top-class —
+                    exactly what a big brand demands.</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">AS</div>
+                    <div>
+                        <div class="testi-name">Arjun Shah</div>
+                        <div class="testi-role">Marketing Head, TechNova India</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section class="about" id="about">
+        <div class="about-left reveal">
+            <div class="section-label">About Us</div>
+            <h2 class="section-title" style="margin-bottom:2rem;">Crafting Visuals <span class="outline">That
+                    Convert</span></h2>
+            <p class="about-text">Vinimaya Group is a dedicated 3D visualization and motion studio based in Surat,
+                Gujarat. We partner with brands, manufacturers, architects, and agencies who understand that exceptional
+                visual content is not a luxury — it is a competitive advantage.</p>
+            <p class="about-text">Every project is built from scratch to your brief — never templated, never
+                compromised. Our team brings together technical mastery and creative vision to produce visuals that
+                genuinely move people.</p>
+            <p class="about-text">We work with clients across India and internationally, handling end-to-end visual
+                production so you can focus on what matters most: growing your business.</p>
+            <div style="margin-top:2.5rem;display:flex;gap:2rem;flex-wrap:wrap;">
+                <div>
+                    <div
+                        style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--white);letter-spacing:-0.04em;">
+                        10+</div>
+                    <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);">
+                        Projects Done</div>
+                </div>
+                <div>
+                    <div
+                        style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--white);letter-spacing:-0.04em;">
+                        2+</div>
+                    <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);">
+                        Years Active</div>
+                </div>
+                <div>
+                    <div
+                        style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--white);letter-spacing:-0.04em;">
+                        100%</div>
+                    <div style="font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);">
+                        Satisfaction</div>
+                </div>
+            </div>
+        </div>
+        <div class="about-right reveal">
+            <div class="section-label">Why Vinimaya</div>
+            <h3 class="section-title" style="font-size:1.6rem;margin-bottom:1.8rem;">Built on <span
+                    class="outline">Trust</span></h3>
+            <div class="highlights">
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">Dedicated project manager from brief to final delivery</div>
+                </div>
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">Fast turnarounds without ever compromising quality</div>
+                </div>
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">Unlimited revision rounds until you are 100% satisfied</div>
+                </div>
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">Remote-friendly workflow with transparent communication</div>
+                </div>
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">Full file ownership — all source files handed over on delivery</div>
+                </div>
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">Competitive pricing with no hidden charges</div>
+                </div>
+                <div class="hl-row">
+                    <div class="hl-check">✓</div>
+                    <div class="hl-text">1+ years of proven studio experience across industries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FAQ ═══ -->
+    <section class="faq" id="faq">
+        <div class="section-header reveal" style="grid-template-columns:1fr;">
+            <div>
+                <div class="section-label">FAQ</div>
+                <h2 class="section-title">Frequently Asked <span class="outline">Questions</span></h2>
+            </div>
+        </div>
+        <div class="faq-list reveal">
+            <div class="faq-item open">
+                <div class="faq-q">How long does a 3D product visualization project take? <span
+                        class="faq-icon">+</span></div>
+                <div class="faq-a">A standard 3D product render typically takes 3–7 business days depending on
+                    complexity, number of views, and revision rounds. Animated sequences may take 1–3 weeks. We always
+                    confirm the exact timeline before starting your project.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Do you need the physical product to create 3D renders? <span
+                        class="faq-icon">+</span></div>
+                <div class="faq-a">No — we can work from technical drawings, CAD files, reference images, or even rough
+                    sketches. This is one of the biggest advantages of 3D visualization: you can market and sell
+                    products before they are manufactured.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">What file formats do you deliver? <span class="faq-icon">+</span></div>
+                <div class="faq-a">We deliver in all standard formats: JPG, PNG, TIFF for images; MP4, MOV for video;
+                    and source files in Blender, Cinema 4D, or the software used. We tailor output specifications to
+                    your exact platform needs — web, print, social media, or broadcast.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">How many revisions are included? <span class="faq-icon">+</span></div>
+                <div class="faq-a">We offer unlimited revisions until you are completely satisfied with the output. Our
+                    process includes structured review checkpoints at concept, mid-production, and pre-delivery stages
+                    to ensure we stay aligned throughout the project.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Do you work with clients outside Surat / Gujarat? <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-a">Absolutely. We work with clients across India and internationally. Our entire
+                    workflow is remote-friendly — we use clear briefing documents, regular update calls, and cloud-based
+                    file sharing to ensure a smooth collaboration regardless of location.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">How do we get started? <span class="faq-icon">+</span></div>
+                <div class="faq-a">Simply fill out the project brief form on this page or reach us via WhatsApp/email.
+                    Share your project details — what you need, your timeline, and budget — and we will respond within
+                    24 hours with a plan and quotation.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section class="contact" id="contact">
+        <div class="contact-left reveal">
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title" style="margin-bottom:1rem;">Let's <span class="outline">Create</span><br>Together
+            </h2>
+            <p class="about-text" style="max-width:360px;margin-top:1.2rem;">Have a project in mind? Tell us about it.
+                We respond within 24 hours with a detailed plan and quote — no obligations.</p>
+            <div class="contact-items">
+                <div class="contact-item">
+                    <div class="ci-icon">📍</div>
+                    <div>
+                        <div class="ci-label">Studio Address</div>
+                        <div class="ci-value">Surat, Gujarat, India</div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="ci-icon">✉️</div>
+                    <div>
+                        <div class="ci-label">Email Us</div>
+                        <div class="ci-value"><a href="mailto:vinimayagroup26@gmail.com">vinimayagroup26@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="ci-icon">📞</div>
+                    <div>
+                        <div class="ci-label">Phone / WhatsApp</div>
+                        <div class="ci-value"><a href="tel:+919687991925">+91 96879 91925</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="social-links">
+                <div class="social-title">Follow Our Work</div>
+                <div class="social-row">
+                    <a href="https://www.instagram.com/vinimaya__group?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-btn">Instagram</a>
+                    <a href="https://x.com/VinimayaGruop" class="social-btn">Twitter</a>
+                    <a href="https://www.linkedin.com/in/vinimaya-group-1886343a1/" class="social-btn">LinkedIn</a>
+                    <a href="https://www.youtube.com/@VINIMAYAGROUP" class="social-btn">YouTube</a>
+                </div>
+            </div>
+            <div class="map-placeholder">
+                <span class="map-pin">📍</span>
+                Surat, Gujarat, India
+            </div>
+        </div>
+        <div class="contact-right reveal">
+    <div class="section-label">Project Brief</div>
+    <br>
+
+    <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label class="form-label">Your Name *</label>
+                <input type="text" name="name" class="form-control" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Company / Brand</label>
+                <input type="text" name="company" class="form-control" placeholder="Company name">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label class="form-label">Email Address *</label>
+                <input type="email" name="email" class="form-control" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Phone / WhatsApp</label>
+                <input type="tel" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label">Service Required *</label>
+            <select name="service" class="form-control" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>3D Product Visualization</option>
+                <option>3D Animation</option>
+                <option>Video Editing</option>
+                <option>Architectural Walkthrough</option>
+                <option>Brand Film / Corporate Video</option>
+                <option>Multiple Services</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label">Budget Range</label>
+            <select name="budget" class="form-control">
+                <option value="" disabled selected>Select budget range</option>
+                <option>Under ₹10,000</option>
+                <option>₹10,000 – ₹25,000</option>
+                <option>₹25,000 – ₹50,000</option>
+                <option>₹50,000 – ₹1,00,000</option>
+                <option>Above ₹1,00,000</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label">Project Details *</label>
+            <textarea name="message" class="form-control"
+                placeholder="Describe your project..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-send">Send Project Brief →</button>
+    </form>
+
+    <p style="font-size:0.72rem;color:var(--muted);margin-top:1rem;line-height:1.6;">
+        We typically respond within 24 hours.
+    </p>
+</div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="data:image/png;base64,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"
+                        alt="Vinimaya Group">
+                    Vinimaya Group
+                </div>
+                <p class="footer-tagline">A dedicated 3D visualization and motion studio crafting extraordinary product
+                    visuals, animations, and video content for brands that demand excellence.</p>
+                <div class="social-row">
+                    <a href="https://www.instagram.com/vinimaya__group?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-btn">IG</a>
+                    <a href="https://x.com/VinimayaGruop" class="social-btn">X</a>
+                    <a href="https://www.linkedin.com/in/vinimaya-group-1886343a1/" class="social-btn">IN</a>
+                    <a href="https://www.youtube.com/@VINIMAYAGROUP" class="social-btn">YT</a>
+                </div>
+            </div>
+            <div>
+                <div class="footer-col-title">Services</div>
+                <ul class="footer-links-list">
+                    <li><a href="#services">3D Product Visualization</a></li>
+                    <li><a href="#services">3D Animation</a></li>
+                    <li><a href="#services">Video Editing</a></li>
+                    <li><a href="#services">Architectural Walkthrough</a></li>
+                    <li><a href="#services">Brand Films</a></li>
+                    <li><a href="#services">CGI &amp; VFX</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-col-title">Company</div>
+                <ul class="footer-links-list">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#work">Portfolio</a></li>
+                    <li><a href="#process">Our Process</a></li>
+                    <li><a href="#testimonials">Client Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer-col-title">Contact</div>
+                <ul class="footer-contact-list">
+                    <li>📍 Surat, Gujarat, India</li>
+                    <li>✉️ <a href="mailto:vinimayagroup26@gmail.com">vinimayagroup26@gmail.com</a></li>
+                    <li>📞 <a href="tel:+919687991925">+91 96879 91925</a></li>
+                    <li>💬 WhatsApp available</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copy">© 2026 Vinimaya Group. All rights reserved. · Surat, Gujarat, India</div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/vinimaya__group?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Instagram</a>
+                <a href="https://x.com/VinimayaGruop">Twitter</a>
+                <a href="https://www.linkedin.com/in/vinimaya-group-1886343a1/">LinkedIn</a>
+                <a href="https://www.youtube.com/@VINIMAYAGROUP">YouTube</a>
+            </div>
+            <div class="footer-legal">3D Studio · Animation · Video Editing</div>
+        </div>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+
+</html>
